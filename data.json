@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Hola, soy Adrián"
+  },
+  "about": {
+    "title": "Sobre de Mí",
+    "text": "Actualmente me encuentro aprendiendo programación con Scratch, una plataforma que me permite combinar creatividad y lógica para desarrollar juegos, animaciones e historias interactivas. Este proceso me está ayudando a fortalecer mi pensamiento computacional y a descubrir nuevas formas de expresar mis ideas a través de la tecnología."
+  },
+
+  "frase": [
+    {
+      "title": "11 meses de experiencia en programación",
+      "subtitle": ""
+    },
+    {
+      "title": "Actualmente, aprendiendo programación en scratch",
+      "subtitle": ""
+    }
+  ],
+
+
+  "skills": {
+    "title": "HABILIDADES",
+    "codeSoftware": [
+      { "name": "SCRATCH", "icon": "imagenes/icons/scratch.png" }
+    ],
+    "aptitudes": [
+      { "name": "Creatividad", "icon": "fa-solid fa-palette" },
+      { "name": "Comunicación", "icon": "fa-solid fa-comment" },
+      { "name": "Honestidad", "icon": "fa-solid fa-heart" },
+      { "name": "Proactividad", "icon": "fa-solid fa-bolt" },
+      { "name": "Responsabilidad", "icon": "fa-solid fa-medal" },
+      { "name": "Trabajo en equipo", "icon": "fa-solid fa-users" }
+    ]
+  },
+
+  "experiencia": [
+    {
+      "title": "Curso de Programación Scratch & AI",
+      "year": "2025",
+      "image": "imagenes/certificados/certificado-scratch.png",
+      "tools": ["Scratch", "Piskel", "Machine Learning for Kids"],
+      "description": "En este curso aprendí los conceptos básicos de programación, como las variables, los bucles, las funciones, los eventos y las condicionales, utilizando la plataforma Scratch. Además, desarrollé mis propios videojuegos y creé diseños personalizados en la plataforma Piskel. También exploré los fundamentos del machine learning, entrenando mis propios modelos en ML for Kids e integrándolos en mis proyectos de Scratch, lo que me permitió combinar creatividad y tecnología de manera práctica e innovadora.",
+      "accomplishments": "Ganador: Proyecto más divertido"
+    }
+  ],
+
+"proyectos": {
+    "description": "Las principales áreas en las que me desempeño son Desarrollo de Videojuegos en Scratch. Conoce algunos de mis proyectos favoritos a continuación.",
+    "items": [
+      {
+        "category": "Scratch",
+        "title": "Mario Bros",
+        "description": "Mi versión del famosa juego 'Mario Bros'",
+        "image": "imagenes/proyectos/mario.jpg",
+        "link": "https://scratch.mit.edu/projects/1154532943"
+      },
+      {
+        "category": "Scratch",
+        "title": "Mario Bros IA",
+        "description": "Mi versión del famosa juego 'Mario Bros' incluyendo mi aprendizaje de Machine Learning.",
+        "image": "imagenes/proyectos/marioo.jpg",
+        "link": "https://scratch.mit.edu/projects/1180213295"
+      },
+      {
+        "category": "Scratch",
+        "title": "Kirby",
+        "description": "Mi proyecto de graduación está inspirado en Kirby.",
+        "image": "imagenes/proyectos/kirby.jpg",
+        "link": "https://scratch.mit.edu/projects/1186099391"
+      }
+    ]
+  },
+
+  "testimonios": [
+    {
+      "text": "Adrián se destacó en la participación de proyectos, y como capitan del equipo de programación, demostrando ser una persona responsable y honesta.",
+      "cliente": "Angela E.",
+      "cargo": "Tutor en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    },
+    {
+      "text": "Adrián ha demostrado ser una persona muy responsable, trabajador y compañerista.",
+      "cliente": "Alejandra L.",
+      "cargo": "Tutor en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    }
+  ]
+
+
+}
